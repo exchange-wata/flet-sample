@@ -1,0 +1,17 @@
+# 仮想環境
+venv/
+
+# ビルド成果物
+dist/
+build/
+*.spec
+
+# Pythonキャッシュ
+__pycache__/
+*.pyc
+
+# 一時ファイル
+.DS_Store
+
+# Fletやアプリの一時保存用ディレクトリ
+storage/
